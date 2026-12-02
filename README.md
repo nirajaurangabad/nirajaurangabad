@@ -3,11 +3,13 @@
 </div>
 
 <div align="center">
+  <!-- Yahan tumhari photo lag gayi hai -->
   <img src="https://github.com/nirajaurangabad/nirajaurangabad/blob/main/photo_2026-11-03_20-37-07.jpg?raw=true" alt="Niraj Aurangabad" width="180" style="border-radius: 50%;" />
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=36&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=950&lines=⚡+NIRAJ+DEVELOPER+⚡;🔥+TECH+ENTHUSIAST+🔥;💻+CODE+THE+FUTURE;🚀+THINK+BEYOND+LIMITS" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.herokuapp.com/?<img src="https://readme-typing-svg.herokuapp.com/?<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=36&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=950&lines=⚡+NIRAJ+DEVELOPER+⚡;🔥+TECH+ENTHUSIAST+🔥;💻+CODE+THE+FUTURE;🚀+THINK+BEYOND+LIMITS">
 </h1>
 
 <h3 align="center">🚀 APK Developer | 🛠️ Game Hacking & Modding | 🎨 Graphic Designer</h3>
@@ -190,11 +192,11 @@
   <h2>⭐ Thank you for visiting my profile! ⭐</h2>
   <p><em>If you found my work interesting, consider giving it a star 🌟</em></p>
   
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Happy+Coding!+💻;Keep+Modding!+🚀;Stay+Curious!+🌟&center=true&size=20&color=gradient" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Happy+Coding!+💻;Keep+Modding!+🚀;Stay+Curious!+🌟&center=true&size=20&color=gradient">
 </div>
 
 ---
 
 <div align="center">
   <sub>✨ Crafted with ❤️ by <a href="https://github.com/nirajaurangabad">Niraj Aurangabad</a> ✨</sub>
-</div>
+</div>  kuch error  hai kya
