@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Niraj%20Aurangabad&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=gradient" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Niraj%20Aurangabad&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=gradient" alt="Header Banner" />
 </div>
 
 <div align="center">
-  <!-- Yahan tumhari photo lag gayi hai -->
   <img src="https://github.com/nirajaurangabad/nirajaurangabad/blob/main/photo_2026-11-03_20-37-07.jpg?raw=true" alt="Niraj Aurangabad" width="180" style="border-radius: 50%;" />
 </div>
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=900&size=36&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=950&lines=⚡+NIRAJ+DEVELOPER+⚡;🔥+TECH+ENTHUSIAST+🔥;💻+CODE+THE+FUTURE;🚀+THINK+BEYOND+LIMITS" alt="Typing SVG" />
 </h1>
+
 <h3 align="center">🚀 APK Developer | 🛠️ Game Hacking & Modding | 🎨 Graphic Designer</h3>
 
 <p align="center">
@@ -183,18 +183,18 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer Banner" />
 </div>
 
 <div align="center">
   <h2>⭐ Thank you for visiting my profile! ⭐</h2>
   <p><em>If you found my work interesting, consider giving it a star 🌟</em></p>
   
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Happy+Coding!+💻;Keep+Modding!+🚀;Stay+Curious!+🌟&center=true&size=20&color=gradient">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Happy+Coding!+💻;Keep+Modding!+🚀;Stay+Curious!+🌟&center=true&size=20&color=gradient" alt="Footer Typing SVG" />
 </div>
 
 ---
 
 <div align="center">
   <sub>✨ Crafted with ❤️ by <a href="https://github.com/nirajaurangabad">Niraj Aurangabad</a> ✨</sub>
-</div>  kuch error  hai kya
+</div>
