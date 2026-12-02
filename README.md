@@ -8,10 +8,8 @@
 </div>
 
 <h1 align="center">
-  <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com/?<img src="https://readme-typing-svg.herokuapp.com/?<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=36&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=950&lines=⚡+NIRAJ+DEVELOPER+⚡;🔥+TECH+ENTHUSIAST+🔥;💻+CODE+THE+FUTURE;🚀+THINK+BEYOND+LIMITS">
+  <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=900&size=36&duration=2000&pause=600&color=FF00FF&center=true&vCenter=true&width=950&lines=⚡+NIRAJ+DEVELOPER+⚡;🔥+TECH+ENTHUSIAST+🔥;💻+CODE+THE+FUTURE;🚀+THINK+BEYOND+LIMITS" alt="Typing SVG" />
 </h1>
-
 <h3 align="center">🚀 APK Developer | 🛠️ Game Hacking & Modding | 🎨 Graphic Designer</h3>
 
 <p align="center">
