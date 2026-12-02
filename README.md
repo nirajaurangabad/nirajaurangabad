@@ -9,7 +9,7 @@
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+World!+👋;I'm+Niraj+Aurangabad;Multi-Disciplinary+Developer+💻;&center=true&size=30">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Initializing+NIRAJ.exe...;Full+Stack+Developer+💻;Tech+Explorer+⚡;Think+Beyond+Limits+🚀;&center=true&size=30&color=00FF00">
   </a>
 </h1>
 
