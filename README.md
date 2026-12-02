@@ -9,8 +9,7 @@
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Initializing+NIRAJ.exe...;Full+Stack+Developer+💻;Tech+Explorer+⚡;Think+Beyond+Limits+🚀;&center=true&size=30&color=00FF00">
-  </a>
+<img src="https://readme-typing-svg.herokuapp.com/?<img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+My+World+🌍;I'm+Niraj+Developer;Code+%7C+Create+%7C+Innovate;Turning+Ideas+Into+Reality+🚀;&center=true&size=30&color=00FFFF">  </a>
 </h1>
 
 <h3 align="center">🚀 APK Developer | 🛠️ Game Hacking & Modding | 🎨 Graphic Designer</h3>
