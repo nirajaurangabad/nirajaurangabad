@@ -143,56 +143,6 @@
 
 ---
 
-## 📌 All My Repositories (Auto-Updating)
-
-*Yahan mere saare projects automatically update hote rehte hain. Isme stars, forks aur language sab live dikhta hai.*
-
-<div align="center">
-
-<a href="https://github.com/nirajaurangabad/Fast-API-Scanner-CMD">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=Fast-API-Scanner-CMD&theme=tokyonight" alt="Fast API Scanner" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/terabox-downloader">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=terabox-downloader&theme=tokyonight" alt="Terabox Downloader" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/my-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=my-api&theme=tokyonight" alt="My API" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/monitor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=monitor&theme=tokyonight" alt="Monitor" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/my-api-proxy">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=my-api-proxy&theme=tokyonight" alt="My API Proxy" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/edu-hunter">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=edu-hunter&theme=tokyonight" alt="Edu Hunter" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/nirajaurangabad">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=nirajaurangabad&theme=tokyonight" alt="Profile Repo" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/player-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=player-&theme=tokyonight" alt="Player" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/telegram-video-player">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=telegram-video-player&theme=tokyonight" alt="Telegram Video Player" />
-</a>
-
-<a href="https://github.com/nirajaurangabad/proxy">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirajaurangabad&repo=proxy&theme=tokyonight" alt="Proxy" />
-</a>
-
-</div>
-
----
-
 ## 🐍 My Contribution Graph
 
 <div align="center">
