@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Niraj%20Aurangabad&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=gradient" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=NIRAJ
+  %20HASNAIN&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=gradient" alt="Header Banner" />
 </div>
 
 <div align="center">
