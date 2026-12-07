@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/nirajaurangabad/nirajaurangabad/blob/main/photo_2026-11-03_20-37-07.jpg?raw=true" alt="Niraj Aurangabad" width="180" style="border-radius: 50%;" />
+  <img src="https://github.com/nirajaurangabad/nirajaurangabad/blob/main/photo_2026-11-03_20-37-07.jpg?raw=true" alt="NIRAJ HASNAIN" width="180" style="border-radius: 50%;" />
 </div>
 
 <h1 align="center">
